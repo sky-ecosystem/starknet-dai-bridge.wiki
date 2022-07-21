@@ -10,4 +10,8 @@
 4. settlement 
    * no settle (on L1) - no `Settle` events emitted from the `TeleportJoin` contract for more than `DAYS_THRESHOLD` day _(by optimistic teleport)_
    * no flush (on L2) - no `Flushed` events emitted from the `l2_dai_teleport_gateway` contract for more than `DAYS_THRESHOLD` days - difficult to implement 'no settle' check should be enough 
-
+## What is practical?
+Until there is no practical way to query Starknet for events we should not do more than this:
+* bridge invariant
+* unbacked teleports
+* no settle events
